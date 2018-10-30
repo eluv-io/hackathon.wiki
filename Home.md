@@ -54,7 +54,7 @@ In this challenge, competitors are invited to create compelling new applications
 #### Example Code and Slack Channel
 On Thursday November 1st around 12 midnight Pacific Time we will publish here example code for creating and deploying smart contracts and creating browser and Roku applications that use the fabric APIs to stimulate your thinking and to provide starting points.  
 
-### Challenge Option 2 - Eluvio Machine Learning Challenge - Video Tagging
+### Challenge Option 2 - Eluvio Machine Learning Challenge - Audio Tagging
 
 The Content Fabric has potentially unlimited capacity to store metadata classifying the content, and, with the programmability of the bitcode sandbox, to use this metadata to create virtually any customized or personalized media output or to offer personalized, just-in-time searching and interest matching of content in the fabric. At Eluvio, we are building a universal video classification machine to understand different types of videos better, by applying both traditional machine learning algorithms as well as state-of-the-art deep learning architectures. In this competition, you are challenged to produce an end-to-end solution for one specific type of video classification problem: audio classification, where the audio could capture most key information for the corresponding video.
 
