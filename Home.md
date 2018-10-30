@@ -45,7 +45,7 @@ The content fabric APIs give application developers access to a scalable, decent
 
 In this challenge, competitors are invited to create compelling new applications that utilize the content fabric APIs in the management, distribution, consumption or monetization of digital content. Competitors should note that the end-version of the content fabric will implement a fully trustless security model where the fabric software may run on contributed 3rd party hosts and where participants in the system control their interaction with the platform via its blockchain security. Solutions are invited to exploit these properties!
 
-#### Evalution Criteria
+#### Evaluation Criteria
 * Submissions can use any of the  fabric’s APIs including content publishing, streaming, smart contract, and custom bitcode APIs, and will be judged on a few key criteria:
 * Creative, correct use of the fabric APIs to publish, stream, personalize and create monetary value around digital content.
 * The proposed solution’s benefit to participants in the network, i.e. content consumers, content publishers and content sponsors. Solutions that have positive network effects will receive the highest scores.
