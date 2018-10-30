@@ -64,8 +64,10 @@ A set of news audios (data/audio/*.wav) with associated tag(s) (data/tags.json) 
 
 #### Evaluation Metrics
 Solutions are evaluated the Global Average Precision (GAP) at k, where k=5, using a test set of audios (provided without tags). For each audio, you will submit a list of predicted labels and their corresponding confidence scores. The evaluation takes the predicted labels that have the highest k confidence scores for each audio, then treats each prediction and the confidence score as an individual data point in a long list of global predictions, to compute the Average Precision across all of the predictions and all the audios. If a submission has N predictions (label/confidence pairs) sorted by its confidence score, then the Global Average Precision is computed as:
-GAP=iNP(i)r(i)
-where N is the number of final predictions (if there are 5 predictions for each audio, then N = 5 * #Audios), p(i)is the precision, and r(i)is the recall. A python implementation of GAP can be found here.
+
+![formula](https://latex.codecogs.com/gif.latex?%5Cfn_jvn%20GAP%20%3D%20%5Csum_%7Bi%7D%5E%7BN%7DP%28i%29%5CDelta%20r%28i%29)
+
+where N is the number of final predictions (if there are 5 predictions for each audio, then N = 5 * #Audios), p(i)is the precision, and r(i)is the recall. A python implementation of GAP can be found [here](https://github.com/google/youtube-8m/blob/master/average_precision_calculator.py#L179).
 
 #### Submission File
 For each AudioId in the test set, you must predict a list of labels and their corresponding confidence scores. The file should contain a header and have the following format:
