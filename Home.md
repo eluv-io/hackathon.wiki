@@ -76,7 +76,7 @@ For each AudioId in the test set, you must predict a list of labels and their co
  
 #### <span style="color:red">Special Requirement</span>
 
-In order to be eligible to compete for the prize, each team’s final submission must include (1) a **submission file** as described above, and (2) a **documented model** and an * **inference script** *that can reproduce the result. The model should take either audios or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable audio/text tagging model, thus **<span style="color:red">manual labeling and training on test dataset are strictly forbidden</span>**. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team.
+In order to be eligible to compete for the prize, each team’s final submission must include (1) a **submission file** as described above, and (2) a **documented model** and an **inference script** that can reproduce the result. The model should take either audios or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable audio/text tagging model, thus **<span style="color:red">manual labeling and training on test dataset are strictly forbidden</span>**. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team.
 
 Send email to calhacks@eluv.io or post on our slack channel for further information/clarification.
 
