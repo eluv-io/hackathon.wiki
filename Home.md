@@ -13,7 +13,7 @@ In this Hackathon we would like to challenge participants to create applications
         - [Specific APIs](#Specific-APIs)
         - [Evalution Criteria](#Evalution-Criteria)
         - [Example Code and Slack Channel](#Example-Code-and-Slack-Channel)    
-    - [Challenge Option 2 - Eluvio Machine Learning Challenge - Video Tagging](#Challenge-Option-2---Eluvio-Machine-Learning-Challenge---Audio-Tagging)
+    - [Challenge Option 2 - Eluvio Machine Learning Challenge - Audio Tagging](#Challenge-Option-2---Eluvio-Machine-Learning-Challenge---Audio-Tagging)
         - [Dataset](#Dataset)
         - [Evaluation Metrics](#Evaluation-Metrics)
         - [Submission File](#Submission-File)
