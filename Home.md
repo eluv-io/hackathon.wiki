@@ -56,7 +56,7 @@ etc.
 Special Requirement: In order to be eligible to compete for the prize, each team’s final submission must include (1) a submission file as described above, and (2) a well-documented model that can reproduce the result. The model should take either videos or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable video/text tagging model, thus manual labeling and training on test dataset are strictly forbidden. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team. 
 Send email to calhacks@eluv.io or post on our slack channel for further information/clarification.
 
-**Prizes**
+**<a name="Prizes">Prizes</a>**
 * 1st place solution in each category: Xiaomi Mi Electric Scooter or SainSmart 3-D Printer
 * 2nd place solution in each category: JVC Noise Cancelling Wireless Headphones
 * 3rd place solution in each category: Premium OGIO Rockwell Backpacks
