@@ -51,15 +51,4 @@ Special Requirement: In order to be eligible to compete for the prize, each team
 Send email to youliang@eluv.io or post on our slack channel for further information/clarification. 
 Good luck and happy hacking!  
 
-
-
-
-
-
 Slack channel: calhackseluvio.slack.com
-
-## Outline
-
-- Architecture overview
-- APIs and sample code
-- Examples
