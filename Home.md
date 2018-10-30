@@ -4,7 +4,9 @@ Eluvio is a Berkeley-based software start-up building new technology to make tod
 
 To realize the Content Fabric we are innovating several new foundational technologies for high performance, machine learning-driven content routing; programmable, just-in-time media delivery; trustless content protection, and scalable smart contracts for multi-party transactions.  In this Hackathon we would like to challenge participants to create applications of the content fabric APIs, and to help us in expanding the machine learning capabilities around digital content in the platform.
 
-Specifically, CalHacks participants may choose among 2 Possible Projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with prizes as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Thursday November 1.
+# CalHacks Challenge Opportunities!
+
+CalHacks participants may choose among two possible P\projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with [prizes](#prizes) as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Thursday November 1.
 
 We will also be running a slack channel for Hackathon participants to ask questions and several of us will be present at the Hackathon event.
 
@@ -14,7 +16,7 @@ Slack channel: calhackseluvio.slack.com
 
 Good luck and Happy Hacking!!
 
-Eluvio Content Fabric API Challenge
+**Eluvio Content Fabric API Challenge**
 
 The content fabric APIs give application developers access to a scalable, decentralized system for storing and distributing digital content; fast, just-in-time streaming of video; a programmable bitcode pipeline (using LLVM/WASM) for customizing the media, and an embedded blockchain ledger mediating all access operations on content (create, modify, view) and providing "trustless" protection of the content in the fabric. The fabric APIs also allow for verification proofs of the integrity of content versions, and through built-in smart contracts, make possible value exchanges between user groups (content creators, sponsors, viewers) when content is created or consumed. 
 
@@ -36,7 +38,7 @@ Evalution Criteria
 Example Code & Slack Channel
 On Thursday November 1st around 12 midnight Pacific Time we will publish here example code for creating and deploying smart contracts and creating browser and Roku applications that use the fabric APIs to stimulate your thinking and to provide starting points.  
 
-Eluvio Machine Learning Challenge: Video Tagging
+**Eluvio Machine Learning Challenge: Video Tagging**
 
 The Content Fabric has potentially unlimited capacity to store metadata classifying the content, and, with the programmability of the bitcode sandbox, to use this metadata to create virtually any customized or personalized media output or to offer personalized, just-in-time searching and interest matching of content in the fabric. At Eluvio, we are building a universal video classification machine to understand different types of videos better, by applying both traditional machine learning algorithms as well as state-of-the-art deep learning architectures. In this competition, you are challenged to produce an end-to-end solution for a specific video classification problem: audio-oriented news classification, where audio is at least as significant as vision. 
 
@@ -52,7 +54,13 @@ gmh5wj64Cx8,1 0.5 2 0.3 3 0.1
 etc. 
  
 Special Requirement: In order to be eligible to compete for the prize, each team’s final submission must include (1) a submission file as described above, and (2) a well-documented model that can reproduce the result. The model should take either videos or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable video/text tagging model, thus manual labeling and training on test dataset are strictly forbidden. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team. 
-Send email to youliang@eluv.io or post on our slack channel for further information/clarification. 
-Good luck and happy hacking!  
+Send email to calhacks@eluv.io or post on our slack channel for further information/clarification.
+
+Prizes
+* 1st place solution in each category: Xiaomi Mi Electric Scooter or SainSmart 3-D Printer
+* 2nd place solution in each category: JVC Noise Cancelling Wireless Headphones
+* 3rd place solution in each category: Premium OGIO Rockwell Backpacks
+
+All prize winners will also enjoy a visit to Eluvio HQ for a deep dive on the Eluvio technology and opportunities for summer internships and full time positions with our team.
 
 
