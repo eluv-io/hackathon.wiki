@@ -16,7 +16,7 @@ Slack channel: calhackseluvio.slack.com
 
 Good luck and Happy Hacking!!
 
-**Challenge Option #1: Eluvio Content Fabric API Challenge**
+**Challenge Option #1: Eluvio Content Fabric API**
 
 The content fabric APIs give application developers access to a scalable, decentralized system for storing and distributing digital content; fast, just-in-time streaming of video; a programmable bitcode pipeline (using LLVM/WASM) for customizing the media, and an embedded blockchain ledger mediating all access operations on content (create, modify, view) and providing "trustless" protection of the content in the fabric. The fabric APIs also allow for verification proofs of the integrity of content versions, and through built-in smart contracts, make possible value exchanges between user groups (content creators, sponsors, viewers) when content is created or consumed. 
 
@@ -38,7 +38,7 @@ Evalution Criteria
 Example Code & Slack Channel
 On Thursday November 1st around 12 midnight Pacific Time we will publish here example code for creating and deploying smart contracts and creating browser and Roku applications that use the fabric APIs to stimulate your thinking and to provide starting points.  
 
-**Challenge Option #2: Eluvio Machine Learning Challenge: Video Tagging**
+**Challenge Option #2: Machine Learning Challenge: Video Tagging**
 
 The Content Fabric has potentially unlimited capacity to store metadata classifying the content, and, with the programmability of the bitcode sandbox, to use this metadata to create virtually any customized or personalized media output or to offer personalized, just-in-time searching and interest matching of content in the fabric. At Eluvio, we are building a universal video classification machine to understand different types of videos better, by applying both traditional machine learning algorithms as well as state-of-the-art deep learning architectures. In this competition, you are challenged to produce an end-to-end solution for a specific video classification problem: audio-oriented news classification, where audio is at least as significant as vision. 
 
