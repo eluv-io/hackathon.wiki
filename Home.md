@@ -16,7 +16,8 @@ In this Hackathon we would like to challenge participants to create applications
     - [Challenge Option 2 - Eluvio Machine Learning Challenge - Video Tagging](#Challenge-Option-2---Eluvio-Machine-Learning-Challenge---Audio-Tagging)
         - [Dataset](#Dataset)
         - [Evaluation Metrics](#Evaluation-Metrics)
-        - [Submission File](#Submission-File)    
+        - [Submission File](#Submission-File)
+        - [Special Requirement](#Special-Requirement)
  - [Special Requirement](#Special-Requirement)
  - [Prizes](#Prizes)
     
