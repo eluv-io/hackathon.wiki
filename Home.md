@@ -6,7 +6,7 @@ To realize the Content Fabric we are innovating several new foundational technol
 
 In this Hackathon we would like to challenge participants to create applications of the content fabric APIs, and to help us in expanding the machine learning capabilities around digital content in the platform.
 
-## Table of content
+## Table of contents
 
 - [CalHacks Challenge Opportunities!](#CalHacks-Challenge-Opportunities)
     - [Challenge Option 1 - Eluvio Content Fabric API Challenge](#Challenge-Option-1---Eluvio-Content-Fabric-API-Challenge)
