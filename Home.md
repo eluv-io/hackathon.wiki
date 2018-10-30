@@ -6,7 +6,7 @@ To realize the Content Fabric we are innovating several new foundational technol
 
 # CalHacks Challenge Opportunities!
 
-CalHacks participants may choose among two possible P\projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with [prizes](#Prizes) as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Thursday November 1.
+CalHacks participants may choose among two possible projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with [prizes](#Prizes) as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Thursday November 1.
 
 We will also be running a slack channel for Hackathon participants to ask questions and several of us will be present at the Hackathon event.
 
