@@ -6,7 +6,11 @@ To realize the Content Fabric we are innovating several new foundational technol
 
 Specifically, CalHacks participants may choose among 2 Possible Projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with prizes as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Thursday November 1.
 
-We will also be running a slack channel starting Friday morning, November 2, for Hackathon participants to ask questions and several of us will be present at the Hackathon event.
+We will also be running a slack channel for Hackathon participants to ask questions and several of us will be present at the Hackathon event.
+
+To join the Slack Channel, email calhacks@eluv.io
+
+Slack channel: calhackseluvio.slack.com
 
 Good luck and Happy Hacking!!
 
@@ -51,4 +55,4 @@ Special Requirement: In order to be eligible to compete for the prize, each team
 Send email to youliang@eluv.io or post on our slack channel for further information/clarification. 
 Good luck and happy hacking!  
 
-Slack channel: calhackseluvio.slack.com
+
