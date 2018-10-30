@@ -56,23 +56,26 @@ On Thursday November 1st around 12 midnight Pacific Time we will publish here ex
 
 ### Challenge Option 2 - Eluvio Machine Learning Challenge - Video Tagging
 
-**Challenge Option #2: Machine Learning Challenge: Audio Tagging**
-
 The Content Fabric has potentially unlimited capacity to store metadata classifying the content, and, with the programmability of the bitcode sandbox, to use this metadata to create virtually any customized or personalized media output or to offer personalized, just-in-time searching and interest matching of content in the fabric. At Eluvio, we are building a universal video classification machine to understand different types of videos better, by applying both traditional machine learning algorithms as well as state-of-the-art deep learning architectures. In this competition, you are challenged to produce an end-to-end solution for one specific type of video classification problem: audio classification, where the audio could capture most key information for the corresponding video.
 
-* **Dataset**: A set of news audios (data/audio/*.wav) with associated tag(s) (data/tags.json) will be provided. To facilitate your modeling process, we also provide subtitles for each one of these audios (data/subtitles.json).
+#### Dataset
+A set of news audios (data/audio/*.wav) with associated tag(s) (data/tags.json) will be provided. To facilitate your modeling process, we also provide subtitles for each one of these audios (data/subtitles.json).
 
-* **Evaluation Metrics**: Solutions are evaluated the Global Average Precision (GAP) at k, where k=5, using a test set of audios (provided without tags). For each audio, you will submit a list of predicted labels and their corresponding confidence scores. The evaluation takes the predicted labels that have the highest k confidence scores for each audio, then treats each prediction and the confidence score as an individual data point in a long list of global predictions, to compute the Average Precision across all of the predictions and all the audios. If a submission has N predictions (label/confidence pairs) sorted by its confidence score, then the Global Average Precision is computed as:
+#### Evaluation Metrics
+Solutions are evaluated the Global Average Precision (GAP) at k, where k=5, using a test set of audios (provided without tags). For each audio, you will submit a list of predicted labels and their corresponding confidence scores. The evaluation takes the predicted labels that have the highest k confidence scores for each audio, then treats each prediction and the confidence score as an individual data point in a long list of global predictions, to compute the Average Precision across all of the predictions and all the audios. If a submission has N predictions (label/confidence pairs) sorted by its confidence score, then the Global Average Precision is computed as:
 GAP=iNP(i)r(i)
 where N is the number of final predictions (if there are 5 predictions for each audio, then N = 5 * #Audios), p(i)is the precision, and r(i)is the recall. A python implementation of GAP can be found here.
 
-* **Submission File**: For each AudioId in the test set, you must predict a list of labels and their corresponding confidence scores. The file should contain a header and have the following format:
+#### Submission File
+For each AudioId in the test set, you must predict a list of labels and their corresponding confidence scores. The file should contain a header and have the following format:
 
 		AudioId,LabelConfidencePairs  
 		gmh5wj64Cx8,1 0.5 2 0.3 3 0.1  
 		etc. 
  
-* **<span style="color:red">Special Requirement</span>**: In order to be eligible to compete for the prize, each team’s final submission must include (1) a submission file as described above, and (2) a documented model and an inference script that can reproduce the result. The model should take either audios or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable audio/text tagging model, thus **<span style="color:red">manual labeling and training on test dataset are strictly forbidden</span>**. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team.
+#### **<span style="color:red">Special Requirement</span>**
+
+In order to be eligible to compete for the prize, each team’s final submission must include (1) a submission file as described above, and (2) a documented model and an inference script that can reproduce the result. The model should take either audios or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable audio/text tagging model, thus **<span style="color:red">manual labeling and training on test dataset are strictly forbidden</span>**. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team.
 
 Send email to calhacks@eluv.io or post on our slack channel for further information/clarification.
 
