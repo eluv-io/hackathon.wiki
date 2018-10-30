@@ -1,5 +1,61 @@
 # Welcome to Eluvio for Cal Hacks 5.0
 
+Eluvio is a Berkeley-based software start-up building new technology to make today's Internet "content centric". Our decentralized software platform, the Eluvio Content Fabric, allows creators of digital content, consumers of digital content, infrastructure providers, and application developers to come together and enjoy a fast, low latency infrastructure for distributing, personalizing, and selling digital content.  
+
+To realize the Content Fabric we are innovating several new foundational technologies for high performance, machine learning-driven content routing; programmable, just-in-time media delivery; trustless content protection, and scalable smart contracts for multi-party transactions.  In this Hackathon we would like to challenge participants to create applications of the content fabric APIs, and to help us in expanding the machine learning capabilities around digital content in the platform.
+
+Specifically, CalHacks participants may choose among 2 Possible Projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with prizes as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Thursday November 1.
+
+We will also be running a slack channel starting Friday morning, November 2, for Hackathon participants to ask questions and several of us will be present at the Hackathon event.
+
+Good luck and Happy Hacking!!
+
+Eluvio Content Fabric API Challenge
+
+The content fabric APIs give application developers access to a scalable, decentralized system for storing and distributing digital content; fast, just-in-time streaming of video; a programmable bitcode pipeline (using LLVM/WASM) for customizing the media, and an embedded blockchain ledger mediating all access operations on content (create, modify, view) and providing "trustless" protection of the content in the fabric. The fabric APIs also allow for verification proofs of the integrity of content versions, and through built-in smart contracts, make possible value exchanges between user groups (content creators, sponsors, viewers) when content is created or consumed. 
+
+Specific APIs include:
+* Create, Update, and Access/View content objects in the fabric via a REST API
+* Set content value on Creation, and implement custom hooks in Access Request, and Finalize operations via blockchain Smart Contracts (solidity source, JavaScript and native Go APIs)
+* Create MPEG-DASH streamable content using provided bitcode, and customize the bitcode for operations such as watermarking, clipping, content insertion, etc.
+* Verify content object versions through a blockchain-backed version proof API
+
+In this challenge, competitors are invited to create compelling new applications that utilize the content fabric APIs in the management, distribution, consumption or monetization of digital content. Competitors should note that the end-version of the content fabric will implement a fully trustless security model where the fabric software may run on contributed 3rd party hosts and where participants in the system control their interaction with the platform via its blockchain security. Solutions are invited to exploit these properties!
+
+Evalution Criteria
+* Submissions can use any of the  fabric’s APIs including content publishing, streaming, smart contract, and custom bitcode APIs, and will be judged on a few key criteria:
+* Creative, correct use of the fabric APIs to publish, stream, personalize and create monetary value around digital content.
+* The proposed solution’s benefit to participants in the network, i.e. content consumers, content publishers and content sponsors. Solutions that have positive network effects will receive the highest scores.
+* Protection of user’s private data and demonstration of understanding of blockchain security principles.
+* Quality of the user experience; applications may include desktop, mobile or SmartTV clients such as using the Roku APIs.
+
+Example Code & Slack Channel
+On Thursday November 1st around 12 midnight Pacific Time we will publish here example code for creating and deploying smart contracts and creating browser and Roku applications that use the fabric APIs to stimulate your thinking and to provide starting points.  
+
+Eluvio Machine Learning Challenge: Video Tagging
+
+The Content Fabric has potentially unlimited capacity to store metadata classifying the content, and, with the programmability of the bitcode sandbox, to use this metadata to create virtually any customized or personalized media output or to offer personalized, just-in-time searching and interest matching of content in the fabric. At Eluvio, we are building a universal video classification machine to understand different types of videos better, by applying both traditional machine learning algorithms as well as state-of-the-art deep learning architectures. In this competition, you are challenged to produce an end-to-end solution for a specific video classification problem: audio-oriented news classification, where audio is at least as significant as vision. 
+
+Dataset: A small set of news videos (data/video/*.mp4) with associated tag(s) (data/tags.json) will be provided. These videos are downloaded from YouTube. To facilitate your modeling process, we also provide subtitles for each one of these videos (data/subtitles.json).   
+
+Evaluation Metrics: Solutions are evaluated the Global Average Precision (GAP) at k, where k=5, using a test set of videos (provided without tags). For each video, you will submit a list of predicted labels and their corresponding confidence scores. The evaluation takes the predicted labels that have the highest k confidence scores for each video, then treats each prediction and the confidence score as an individual data point in a long list of global predictions, to compute the Average Precision across all of the predictions and all the videos. If a submission has N predictions (label/confidence pairs) sorted by its confidence score, then the Global Average Precision is computed as:
+GAP=iNP(i)r(i)
+where N is the number of final predictions (if there are 5 predictions for each video, then N = 5 * #Videos), p(i)is the precision, and r(i)is the recall. A python implementation of GAP can be found here. 
+
+Submission File: For each VideoId in the test set, you must predict a list of labels and their corresponding confidence scores. The file should contain a header and have the following format:
+VideoId,LabelConfidencePairs 
+gmh5wj64Cx8,1 0.5 2 0.3 3 0.1 
+etc. 
+ 
+Special Requirement: In order to be eligible to compete for the prize, each team’s final submission must include (1) a submission file as described above, and (2) a well-documented model that can reproduce the result. The model should take either videos or subtitles as inputs and reproduce the predictions in the submission file. We are expecting a generalizable video/text tagging model, thus manual labeling and training on test dataset are strictly forbidden. This will be verified by Eluvio ML team. Any verification failure will lead to dispute the prize candidacy of the team. 
+Send email to youliang@eluv.io or post on our slack channel for further information/clarification. 
+Good luck and happy hacking!  
+
+
+
+
+
+
 Slack channel: calhackseluvio.slack.com
 
 ## Outline
