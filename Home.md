@@ -72,9 +72,9 @@ where N is the number of final predictions (if there are 5 predictions for each 
 #### Submission File
 For each AudioId in the test set, you must predict a list of labels and their corresponding confidence scores. The file should contain a header and have the following format:
 
-		AudioId,LabelConfidencePairs  
-		gmh5wj64Cx8,1 0.5 2 0.3 3 0.1  
-		etc. 
+	AudioId,LabelConfidencePairs  
+	gmh5wj64Cx8,1 0.5 2 0.3 3 0.1  
+	etc. 
  
 #### <span style="color:red">Special Requirement</span>
 
