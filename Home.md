@@ -67,8 +67,6 @@ Solutions are evaluated the Global Average Precision (GAP) at k, where k=5, usin
 
 ![formula](https://latex.codecogs.com/gif.latex?%5Csmall%20GAP%20%3D%20%5Csum_%7Bi%7D%5E%7BN%7DP%28i%29%5CDelta%20r%28i%29)
 
-![formula](https://latex.codecogs.com/gif.latex?%5Cfn_jvn%20%5Ctiny%20GAP%20%3D%20%5Csum_%7Bi%7D%5E%7BN%7DP%28i%29%5CDelta%20r%28i%29)
-
 where N is the number of final predictions (if there are 5 predictions for each audio, then N = 5 * #Audios), p(i) is the precision, and r(i) is the recall. A python implementation of GAP can be found [here](https://github.com/google/youtube-8m/blob/master/average_precision_calculator.py#L179).
 
 #### Submission File
