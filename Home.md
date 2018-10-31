@@ -1,6 +1,6 @@
 # Welcome to Eluvio for Cal Hacks 5.0
 
-Eluvio is a Berkeley-based software start-up building new technology to make today's Internet "content centric". Our decentralized software platform, the Eluvio Content Fabric, allows creators of digital content, viewers, infrastructure providers, and application developers to come together and enjoy a fast, low latency infrastructure for distributing, personalizing, selling, and viewing digital content.  
+Eluvio is a Berkeley-based software start-up building new technology to make today's Internet "content centric". Our decentralized software platform, the Eluvio Content Fabric, allows creators of digital content, viewers, infrastructure providers, and application developers to come together and enjoy a fast, low latency infrastructure for distributing, personalizing, selling, and consuming digital content.  
 
 To realize the Content Fabric we are innovating several new foundational technologies for high performance, machine learning-driven content routing; programmable, just-in-time media delivery; trustless content protection, and scalable smart contracts for multi-party transactions.  
 
