@@ -53,7 +53,7 @@ In this challenge, competitors are invited to create compelling new applications
 * Quality of the user experience; applications may include desktop, mobile or SmartTV clients such as using the Roku APIs.
 
 #### Example Code and Slack Channel
-On Thursday November 1st around 12 midnight Pacific Time we will publish here example code for creating and deploying smart contracts and creating browser and Roku applications that use the fabric APIs to stimulate your thinking and to provide starting points.  
+On Friday around 12 midnight Pacific Time we will publish here example code for creating and deploying smart contracts and creating browser and Roku applications that use the fabric APIs to stimulate your thinking and to provide starting points.  
 
 ### Challenge Option 2 - Eluvio Machine Learning Challenge - Audio Tagging
 
