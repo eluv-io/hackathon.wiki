@@ -69,7 +69,7 @@ We have published [example code](https://github.com/eluv-io/Samples) that use th
 
 The Content Fabric has potentially unlimited capacity to store metadata classifying the content, and, with the programmability of the bitcode sandbox, to use this metadata to create virtually any customized or personalized media output or to offer personalized, just-in-time searching and interest matching of content in the fabric. At Eluvio, we are building a universal video classification machine to understand different types of videos better, by applying both traditional machine learning algorithms as well as state-of-the-art deep learning architectures. In this competition, you are challenged to produce an end-to-end solution for one specific type of video classification problem: audio classification, where the audio could capture most key information for the corresponding video.
 
-#### Dataset and Base Solution
+#### Dataset and Baseline Solution
 The training set is a collection of 
 news audios (data/audio/*.wav) with associated tag(s) (data/tags.json). To facilitate your modeling process, we also provide subtitles for each one of these audios (data/subtitles.json). [Here](https://github.com/eluv-io/audio-tagging) you will find both the source code for a baseline solution and datasets for both training and testing. 
 
