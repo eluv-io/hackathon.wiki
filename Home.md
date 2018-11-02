@@ -23,7 +23,7 @@ In this Hackathon we would like to challenge participants to create applications
     
 ## CalHacks Challenge Opportunities!
 
-CalHacks participants may choose among two possible P\projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with [prizes](#prizes) as described.  The API details, sample code, and the data sets for the machine learning problem will be posted here by around 12 midnight on Friday November 2.  The slides from our CalHacks API Challenge presentation are available [here](https://github.com/eluv-io/calhacks/blob/master/ELUVIO%20%40%20CALHACKS%202018.pdf).
+CalHacks participants may choose among two possible P\projects detailed below. The Eluvio team will choose the 3 top solutions in each category, with [prizes](#prizes) as described.  The API details, sample code, and the data sets for the machine learning problem are included in our public repo and highlighted below.  The slides from our CalHacks API Challenge presentation are available [here](https://github.com/eluv-io/calhacks/blob/master/ELUVIO%20%40%20CALHACKS%202018.pdf).
 
 We will also be running a slack channel for Hackathon participants to ask questions and several of us will be present at the Hackathon event.
 
