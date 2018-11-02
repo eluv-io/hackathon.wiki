@@ -33,6 +33,16 @@ Slack channel: calhackseluvio.slack.com
 
 Good luck and Happy Hacking!!
 
+### What Can You Build with the Eluvio APIs? 
+Many possible apps, but a few ideas include:
+#### Distribute (stream, download) digital content from source without pre-transcoding/pre-packaging of outputs, low cost, fast
+#### Create personalized outputs for each user, or device smart TVs, mobile or desktop applications from one source through programmable bitcode 
+#### Tag/classify the media (for anything!), including with ML
+#### Create marketplaces of content, user engagement and sponsorship using the smart contracts, metadata, and blockchain security built in
+#### Allow users to transparently, securely share their data in exchange for their attention
+#### Prove the integrity and version history of media served 
+
+
 ### Challenge Option 1 - Eluvio Content Fabric API Challenge
 
 The content fabric APIs give application developers access to a scalable, decentralized system for storing and distributing digital content; fast, just-in-time streaming of video; a programmable bitcode pipeline (using LLVM/WASM) for customizing the media, and an embedded blockchain ledger mediating all access operations on content (create, modify, view) and providing "trustless" protection of the content in the fabric. The fabric APIs also allow for verification proofs of the integrity of content versions, and through built-in smart contracts, make possible value exchanges between user groups (content creators, sponsors, viewers) when content is created or consumed. 
