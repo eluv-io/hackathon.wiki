@@ -39,8 +39,8 @@ The content fabric APIs give application developers access to a scalable, decent
 
 #### Specific APIs
 * Create, Update, and Access/View content objects in the fabric via the main [Content Fabric REST API](http://eluv.io/api)
-* Set content value on Creation, and implement custom hooks in Access Request, and Finalize operations via blockchain Smart Contracts (solidity source, JavaScript and native Go APIs)
-* Create MPEG-DASH streamable content using provided bitcode, and customize the bitcode for operations such as watermarking, clipping, content insertion, etc.
+* Set content value on Creation, and implement custom hooks in Access Request, and Finalize operations via [Blockchain Smart Contract APIs](https://github.com/eluv-io/elv-client-js) (solidity source, JavaScript and native Go)
+* Create MPEG-DASH streamable content using provided [bitcode APIs](https://github.com/eluv-io/content-bitcode), and customize the bitcode for operations such as watermarking, clipping, content insertion, etc.
 * Verify content object versions through a blockchain-backed version proof API
 
 In this challenge, competitors are invited to create compelling new applications that utilize the content fabric APIs in the management, distribution, consumption or monetization of digital content. Competitors should note that the end-version of the content fabric will implement a fully trustless security model where the fabric software may run on contributed 3rd party hosts and where participants in the system control their interaction with the platform via its blockchain security. Solutions are invited to exploit these properties!
