@@ -35,12 +35,12 @@ Good luck and Happy Hacking!!
 
 ### What Can You Build with the Eluvio APIs? 
 Many possible apps, but a few ideas include:
-#### Distribute (stream, download) digital content from source without pre-transcoding/pre-packaging of outputs, low cost, fast
-#### Create personalized outputs for each user, or device smart TVs, mobile or desktop applications from one source through programmable bitcode 
-#### Tag/classify the media (for anything!), including with ML
-#### Create marketplaces of content, user engagement and sponsorship using the smart contracts, metadata, and blockchain security built in
-#### Allow users to transparently, securely share their data in exchange for their attention
-#### Prove the integrity and version history of media served 
+##### Distribute (stream, download) digital content from source without pre-transcoding/pre-packaging of outputs, low cost, fast
+##### Create personalized outputs for each user, or device smart TVs, mobile or desktop applications from one source through programmable bitcode 
+##### Tag/classify the media (for anything!), including with ML
+##### Create marketplaces of content, user engagement and sponsorship using the smart contracts, metadata, and blockchain security built in
+##### Allow users to transparently, securely share their data in exchange for their attention
+##### Prove the integrity and version history of media served 
 
 
 ### Challenge Option 1 - Eluvio Content Fabric API Challenge
