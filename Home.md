@@ -38,7 +38,7 @@ Good luck and Happy Hacking!!
 The content fabric APIs give application developers access to a scalable, decentralized system for storing and distributing digital content; fast, just-in-time streaming of video; a programmable bitcode pipeline (using LLVM/WASM) for customizing the media, and an embedded blockchain ledger mediating all access operations on content (create, modify, view) and providing "trustless" protection of the content in the fabric. The fabric APIs also allow for verification proofs of the integrity of content versions, and through built-in smart contracts, make possible value exchanges between user groups (content creators, sponsors, viewers) when content is created or consumed. 
 
 #### Specific APIs
-* Create, Update, and Access/View content objects in the fabric via a REST API
+* Create, Update, and Access/View content objects in the fabric via the main [Content Fabric REST API](http://eluv.io/api/)
 * Set content value on Creation, and implement custom hooks in Access Request, and Finalize operations via blockchain Smart Contracts (solidity source, JavaScript and native Go APIs)
 * Create MPEG-DASH streamable content using provided bitcode, and customize the bitcode for operations such as watermarking, clipping, content insertion, etc.
 * Verify content object versions through a blockchain-backed version proof API
