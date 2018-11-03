@@ -11,3 +11,27 @@ API reference: [content-objects](http://www.eluv.io/api/index.html#content-fabri
 > Note: this is only allowed in a dev `Content Fabric` instance configured for authentication bypass
 
 `COMING SOON`
+
+## Publish Video Content
+
+The easiest way to publish video content is to use the `qfab_cli` command-line client.
+
+For help:
+
+```
+  ./qfab_cli submit video --help
+  ./qfab_cli submit imf --help
+```
+
+Example:
+
+```
+  ./qfab_cli submit video --library ilibjALidS82U9EjuffFUnFWE32dHGG --name "My First Video Content" --description "Test" --source ./my-first-video-content.mp4 --log-format console --type hq__Qmf2CBb2f3k8LrMQsBb3mcsqujXJCJtQK4eVLkpBgFCegT --scriptsdir ./ondemand --caddr 0x529d72e0d6e830e3940224b0c2b572191d8d3ea7
+```
+
+Other useful options:
+
+- To charge a fixed amount of credits for this content use:  `--accesscharge 1.0 --accesstype paid`
+- To indicate that ads are available to sponsor this content use:  `--sponsorlibid ilib**** --sponsorhash hq__****`
+
+
