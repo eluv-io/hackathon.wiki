@@ -1,6 +1,6 @@
 ## Getting Started with the APIs
 To start using the content fabric, we suggest reading over the following:
-- The [Developer's Guide](https://github.com/eluv-io/calhacks/wiki/Developer-Guide)Developer's Guide for an architectural overview of the fabric and blockchain APIs.
+- The [Developer's Guide](https://github.com/eluv-io/calhacks/wiki/Developer-Guide) for an architectural overview of the fabric and blockchain APIs.
 - Surveying the Comprehensive REST API docs for the Content Fabric:
 [http://eluv.io/api](http://eluv.io/api)
 - Download the [Eluvio Continnuum Application](http://www.eluv.io/dl/Continuum_v0.045.zip) to get a taste for what an application do with the fabric.
