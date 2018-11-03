@@ -14,3 +14,10 @@ For P2P connectivity (the Ethereum node to node communication protocol) use the 
 ## Add your own Ethereum node to the Content Fabric blockchain
 
 `COMING SOON` - please post to the #eluvio channel on Calhacks slack if blocked by this
+
+## Get accounts on the Content Fabric Ethereum network
+
+Ask for one on the #eluvio channel on Calhacks slack.  We will send you an account in a 'keystore' format.
+Or if you create your own account, send your address on the slack channel so we fund it.
+
+
