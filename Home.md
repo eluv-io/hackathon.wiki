@@ -99,5 +99,6 @@ Send an email to calhacks@eluv.io or post on our slack channel for further infor
 * 1st place solution in each category: Xiaomi Mi Electric Scooter or SainSmart 3-D Printer
 * 2nd place solution in each category: JVC Noise Cancelling Wireless Headphones
 * 3rd place solution in each category: Premium OGIO Rockwell Backpacks
+SPECIAL PRIZE :  A ROKU for all team members with the best Roku application 
 
 All prize winners will also enjoy a visit to Eluvio HQ for a deep dive on the Eluvio technology and opportunities for summer internships and full-time positions with our team.
