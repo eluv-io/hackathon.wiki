@@ -47,6 +47,9 @@ Many possible apps, but a few ideas include:
 
 The content fabric APIs give application developers access to a scalable, decentralized system for storing and distributing digital content; fast, just-in-time streaming of video; a programmable bitcode pipeline (using LLVM/WASM) for customizing the media, and an embedded blockchain ledger mediating all access operations on content (create, modify, view) and providing "trustless" protection of the content in the fabric. The fabric APIs also allow for verification proofs of the integrity of content versions, and through built-in smart contracts, make possible value exchanges between user groups (content creators, sponsors, viewers) when content is created or consumed. 
 
+### Getting Started with the APIs
+Please read: https://github.com/eluv-io/calhacks/wiki/API-Quick-Start-for-the-Content-Fabric-APIs 
+
 #### Specific APIs
 * Create, Update, and Access/View content objects in the fabric via the main [Content Fabric REST API](http://eluv.io/api)
 * Set content value on Creation, and implement custom hooks in Access Request, and Finalize operations via [Blockchain Smart Contract APIs](https://github.com/eluv-io/elv-client-js) (solidity source, JavaScript and native Go)
