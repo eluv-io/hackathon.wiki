@@ -35,7 +35,7 @@ Given a `Content Space`, for example `ispcjALidS82U9EjuffFUnFWE32dHGG`
 
 - Retrieve the resulting transaction ID `txid` and contract address.
 
-2. Create an authorization token - [How to Create an Authorization Token](https://github.com/eluv-io/calhacks/wiki/API-Overview#how-to-create-an-authorization-token)
+2. Create an authorization token - [How to Create an Authorization Token](https://github.com/eluv-io/calhacks/wiki/Create-an-Authorization-Token)
 
 - Use your blockchain address `addr` and the transaction ID obtained above `txid`
 
