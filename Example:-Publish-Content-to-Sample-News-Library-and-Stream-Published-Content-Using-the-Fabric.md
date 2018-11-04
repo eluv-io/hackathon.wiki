@@ -49,6 +49,6 @@ For example in the above case:
 
 Here is a sample page describing the DASH reference player you can use to test, and with documentation for embedding the player in your web app:
 
-https://reference.dashif.org/dash.js/v2.9.2/samples/dash-if-reference-player/index.html
+http://reference.dashif.org/dash.js/v2.4.1/samples/dash-if-reference-player/index.html
 
 If you replace the "stream URL" with your dash manifest url and choose load your stream will play from the fabric.  You will want to embed this player into your application.```
