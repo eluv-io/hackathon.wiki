@@ -1,4 +1,8 @@
 ```
+Install ruby on your Mac using brew install from the terminal
+
+brew install ruby
+
 Download qfab-cli and the supporting scripts (for MacOS; these binaries will not run on other OS's):
 
 http://www.eluv.io/dl/mac/qfab_cli.tgz 
