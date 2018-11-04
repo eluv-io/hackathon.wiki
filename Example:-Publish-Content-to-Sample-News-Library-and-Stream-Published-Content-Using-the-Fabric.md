@@ -1,9 +1,11 @@
+Download qfab-cli and the supporting scripts (for MacOS; these binaries will not run on other OS's):
 
+http://www.eluv.io/dl/mac/qfab_cli.tgz 
+http://www.eluv.io/dl/scripts-ondemand.tgz
 
-```Download qfab-cli and scripts to a directory and extract the contents:
+Unzip the tools into a directory of your choice and change directory into this directory.
 
-
-Run the tool as follows:
+From the command terminal, run the tool as follows:
 
 where :
 --name is the name label you want the content to have in the fabric
