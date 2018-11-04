@@ -6,17 +6,16 @@ http://www.eluv.io/dl/scripts-ondemand.tgz
 
 Unzip the tools into a directory of your choice and change directory into this directory.
 
-From the command terminal, run the tool as follows:
+From the command terminal, run qfab-cli as in the following example: 
+
+$ bin/qfab_cli submit video --library ilib6bPNxKquEsYEmDtDdykqTY --name "Sample News - Big Buck Bunny" --description "Demonstration only" --source "~/Desktop/MEDIA/BBB/SampleVideo_720x480_20mb.mp4" --image "~/Desktop/MEDIA/THUMBNAILS/bbb.png" --scriptsdir ~/ELV2/MP/ondemand/ --type avmaster2000.imf --caddr 0x742d0e5a4ebc3df9fbe3388596b62efd73b01cae  --url http://q1.contentfabric.io
 
 where :
 --name is the name label you want the content to have in the fabric
 --description is just descriptive data
 --source is the path to an MP4 file you are contributing. (Note - while various video formats may work, just use .mp4 for this hackathon as it is known to work)
 
-Leave all other parameters as shown:
-
-~/ELV2/content-fabric (bitcode-composition) $ bin/qfab_cli submit video --library ilib6bPNxKquEsYEmDtDdykqTY --name "Sample News - Big Buck Bunny" --description "Demonstration only" --source "~/Desktop/MEDIA/BBB/SampleVideo_720x480_20mb.mp4" --image "~/Desktop/MEDIA/THUMBNAILS/bbb.png" --scriptsdir ~/ELV2/MP/ondemand/ --type avmaster2000.imf --caddr 0x742d0e5a4ebc3df9fbe3388596b62efd73b01cae  --url http://q1.contentfabric.io
-
+Leave all other parameters as shown.
 
 A successful output will look something like this and say 'content finalized'
 
