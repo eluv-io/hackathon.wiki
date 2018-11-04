@@ -1,9 +1,9 @@
-publish to sample library:
-
-Download qfab-cli and scripts to a directory and extract the contents:
 
 
-Run the tool as follows
+```Download qfab-cli and scripts to a directory and extract the contents:
+
+
+Run the tool as follows:
 
 where :
 --name is the name label you want the content to have in the fabric
@@ -49,4 +49,4 @@ Here is a sample page describing the DASH reference player you can use to test, 
 
 https://reference.dashif.org/dash.js/v2.9.2/samples/dash-if-reference-player/index.html
 
-If you replace the "stream URL" with your dash manifest url and choose load your stream will play from the fabric.  You will want to embed this player into your application.
+If you replace the "stream URL" with your dash manifest url and choose load your stream will play from the fabric.  You will want to embed this player into your application.```
