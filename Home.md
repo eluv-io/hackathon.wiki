@@ -66,7 +66,7 @@ In this challenge, competitors are invited to create compelling new applications
 * Quality of the user experience; applications may include desktop, mobile or SmartTV clients such as using the Roku APIs.
 
 #### Example Code and Slack Channel
-We have published [example code](https://github.com/eluv-io/Samples) that use the fabric APIs to stimulate your thinking and to provide starting points, and a [comprehensive javascript client API](https://github.com/eluv-io/elv-client-js) used in the web app examples..  
+We have published [example code](https://github.com/eluv-io/Samples) that use the fabric APIs to stimulate your thinking and to provide starting points, and a [comprehensive javascript client API](https://github.com/eluv-io/elv-client-js) used in the web app examples.  
 
 ### Challenge Option 2 - Eluvio Machine Learning Challenge - Audio Tagging
 
