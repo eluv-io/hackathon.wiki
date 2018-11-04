@@ -1,4 +1,5 @@
-```Download qfab-cli and the supporting scripts (for MacOS; these binaries will not run on other OS's):
+```
+Download qfab-cli and the supporting scripts (for MacOS; these binaries will not run on other OS's):
 
 http://www.eluv.io/dl/mac/qfab_cli.tgz 
 http://www.eluv.io/dl/scripts-ondemand.tgz
