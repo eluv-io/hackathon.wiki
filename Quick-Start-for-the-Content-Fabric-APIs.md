@@ -24,6 +24,11 @@ Download
 Retrieve the Ethereum from a wallet file
 
 ```
-bin/qfab_cli eth decrypt --keyfile /mydata/keystore/UTC--2019-03-08T04-13-37.524830869Z--a576095d1a8a7f2575f1022852fec8a107c7c809 --password test -o-
+./qfab_cli eth decrypt --keyfile /mydata/keystore/UTC--2019-03-08T04-13-37.524830869Z--a576095d1a8a7f2575f1022852fec8a107c7c809 --password test -o-
 ```
 
+Publish a simple audio content object
+
+```
+./qfab_cli files upload --library ilibmYiLCtFumEbkx2sfiDJYpUXYrzh /mydata/Safari_Sunset_Rhythm_Scott_background_vocals_MP3.mp3
+```
