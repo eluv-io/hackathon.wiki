@@ -1,5 +1,9 @@
 ## Getting Started with the APIs
 To start using the content fabric, we suggest reading over the following:
+
+- JavsScript library documentation: https://eluv-io.github.io/elv-client-js/ElvClient.html
+- JavaScript library: https://github.com/eluv-io/elv-client-js
+
 - The [Developer's Guide](https://github.com/eluv-io/calhacks/wiki/Developer-Guide) for an architectural overview of the fabric and blockchain APIs.
 - Surveying the Comprehensive REST API docs for the Content Fabric:
 [http://eluv.io/api](http://eluv.io/api)
