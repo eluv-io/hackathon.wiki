@@ -32,3 +32,9 @@ Publish a simple audio content object
 ```
 ./qfab_cli files upload --library ilibmYiLCtFumEbkx2sfiDJYpUXYrzh /mydata/Safari_Sunset_Rhythm_Scott_background_vocals_MP3.mp3
 ```
+
+To play the media:
+```
+http://q.contentfabric.io/q/hq__QmULYiKL5t6cbVfppk36gUpXC2LA6tpnZat5fBjgivYiTT/files/Safari_Sunset_Rhythm_Scott_background_vocals_MP3.mp3
+```
+
