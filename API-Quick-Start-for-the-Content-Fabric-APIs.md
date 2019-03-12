@@ -13,6 +13,10 @@ To start using the content fabric, we suggest reading over the following:
 
 ## Command line `qfab_cli`
 
+Download
+- Mac: www.eluv.io/dl/mac/qfab-mac.tgz
+- Linux: www.eluv.io/dl/linux/qfab-installer.sh
+
 Retrieve the Ethereum from a wallet file
 
 ```
